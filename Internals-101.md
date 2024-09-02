@@ -1,6 +1,6 @@
 # Internals 101
 
-How VDK Works is similar to Windows. Let me explain:
+How VDK Works is similar to NT. Let me explain:
 
 There is essentially 2 modes for the OS to work in:
 - Native
